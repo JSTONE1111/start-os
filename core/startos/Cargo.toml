@@ -64,7 +64,7 @@ current_platform = "0.2.0"
 digest = "0.10.7"
 divrem = "1.0.0"
 ed25519 = { version = "2.2.3", features = ["pkcs8", "pem", "alloc"] }
-ed25519-dalek = { version = "2.0.0", features = [
+ed25519-dalek = { version = "2.2.0", features = [
   "serde",
   "zeroize",
   "rand_core",
@@ -109,7 +109,7 @@ nom = "7.1.3"
 num = "0.4.1"
 num_enum = "0.7.0"
 openssh-keys = "0.6.2"
-openssl = { version = "0.10.57", features = ["vendored"] }
+openssl = { version = "0.10.72", features = ["vendored"] }
 p256 = { version = "0.13.2", features = ["pem"] }
 patch-db = { version = "*", path = "../../patch-db/patch-db", features = [
   "trace",
@@ -137,7 +137,7 @@ serde_with = { version = "3.4.0", features = ["macros", "json"] }
 serde_yaml = "0.9.25"
 sha2 = "0.10.2"
 simple-logging = "2.0.2"
-sqlx = { version = "0.7.2", features = [
+sqlx = { version = "0.7.4", features = [
   "chrono",
   "runtime-tokio-rustls",
   "postgres",
@@ -155,11 +155,11 @@ tokio-tar = { git = "https://github.com/dr-bonez/tokio-tar.git" }
 tokio-tungstenite = { version = "0.20.1", features = ["native-tls"] }
 tokio-util = { version = "0.7.9", features = ["io"] }
 torut = "0.2.1"
-tracing = "0.1.39"
+tracing = "0.1.44"
 tracing-error = "0.2.0"
 tracing-futures = "0.2.5"
 tracing-journald = "0.3.0"
-tracing-subscriber = { version = "0.3.17", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
 trust-dns-server = "0.23.1"
 typed-builder = "0.17.0"
 url = { version = "2.4.1", features = ["serde"] }
